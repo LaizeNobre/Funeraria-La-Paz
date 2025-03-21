@@ -1,0 +1,257 @@
+* {
+    margin: 0;
+    padding: 0;
+  }
+  
+  body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #E4E4E4;
+  }
+  
+  header {
+    background-color: #175A7C;
+    color: #fff;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  header .logo img {
+    width: 117px;
+    height: 69px;
+  }
+  
+  header .navegacao ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 20px;
+    margin-right: 20px;
+  }
+  
+  header .navegacao ul li {
+    display: inline;
+    padding-left: 50px;
+    margin-top: 20px;
+  }
+  
+  header .navegacao ul li a {
+    text-decoration: none;
+    color: #fff;
+  }
+  
+  header .navegacao ul li input {
+    padding: 5px;
+    background-color: #175A7C;
+    border: none;
+    border-bottom: solid #fff;
+    margin-left: 550px;
+    ::placeholder {
+      color: #fff
+    }
+    input[type="text"]:focus {
+      outline: none;
+      border: none;
+      border-bottom: solid #fff;
+      color: #fff;
+  }
+  }
+  
+  header .navegacao ul .login img {
+    width: 35px;
+    height: 35px;
+}
+
+  .voltar button {
+    border: none;
+    outline: none;
+    background-color: #E4E4E4;
+    cursor: pointer;
+  }
+
+  .titulo {
+    margin-top: -40px;
+    text-align: left;
+    padding: 20px;
+    margin-left: 90px;
+}
+
+  .titulo h1 {
+    font-size: 40px;
+    position: relative;
+    margin: 0;
+    padding-bottom: 5px;
+    display: inline-block;
+
+}
+
+  h1::after {
+    content: "";
+    display: block;
+    height: 3px;
+    width: 100%;
+    background-color: #1a5c76;
+    position: absolute;
+    width: 185%;
+    left: -12%;
+    bottom: 0;
+}
+
+  .qr-code {
+    display: flex;
+    position: absolute;
+    width: 445px;
+    height: 445px;
+    margin: -610px 0 0 940px;
+    cursor: none;
+  }
+
+ .text {
+  margin-top: 30px;
+  margin-left: 90px;
+  font-size: 26px;
+ }
+
+ a {
+  color: #000;
+ }
+
+ form {
+  margin-top: 50px;
+  margin-left: 90px;
+  .container-button {
+    display: flex;
+    justify-content: center;
+    button {
+      width: 447px;
+      height: 66px;
+      font-size: 30px;
+      background-color: #175A7C;
+      color: #fff;
+      border-radius: 5px;
+      border: none;
+      cursor: pointer;
+    }
+  }
+  div {
+    display: flex;
+    margin: 70px 0 0 0px;
+    label {
+      font-size: 26px;
+    }
+    input {
+      background-color: #E4E4E4;
+      border: none;
+      border-bottom: solid #000;
+      font-size: 26px;
+      ::placeholder {
+        color: #000;
+      }
+      :focus {
+        outline: none;
+        border: none;
+        border-bottom: #000;
+        color: #000;
+      }
+    }
+  }
+ }
+
+ #nome {
+  width: 500px;
+ }
+
+ #cpf {
+  width: 630px;
+ }
+
+ #telefone {
+  width: 585px;
+ }
+
+ #dependentes {
+  width: 460px;
+ }
+
+ #cidade {
+  width: 600px;
+ }
+
+ #observacoes {
+  width: 530px;
+ }
+
+ footer {
+  background-color: #175A7C;
+  color: white;
+  padding: 20px 0;
+  margin-top: 30px;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  flex-wrap: wrap;
+}
+
+.footer-coluna {
+  flex: 1;
+  min-width: 250px;
+  text-align: center;
+}
+
+.footer-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.footer-icon {
+  width: 20px;
+  height: 20px;
+}
+
+.funeraria-logo {
+  max-width: 150px;
+  margin: 0 auto;
+}
+
+.social-links {
+  display: flex;
+  justify-content: space-evenly;
+  gap: 10px;
+  margin-left: 20px;
+  margin-right: 20px;
+}
+
+.social-icon {
+  width: 30px;
+  height: 30px;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 20px;
+  border-top: 1px solid #ffffff50;
+  padding-top: 10px;
+}
+
+.footer-links a {
+  color: white;
+  text-decoration: none;
+  margin: 0 5px;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}

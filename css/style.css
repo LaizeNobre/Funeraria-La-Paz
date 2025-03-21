@@ -1,0 +1,232 @@
+  * {
+    margin: 0;
+    padding: 0;
+  }
+  
+  body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #E4E4E4;
+  }
+  
+  header {
+    background-color: #175A7C;
+    color: #fff;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  header .logo img {
+    width: 117px;
+    height: 69px;
+  }
+  
+  header .navegacao ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 20px;
+  }
+  
+  header .navegacao ul li {
+    display: inline;
+    padding-left: 50px;
+    margin-top: 20px;
+  }
+  
+  header .navegacao ul li a {
+    text-decoration: none;
+    color: #fff;
+  }
+  
+  header .navegacao ul li input {
+    padding: 5px;
+    background-color: #175A7C;
+    border: none;
+    border-bottom: solid #fff;
+    margin-left: 550px;
+    ::placeholder {
+      color: #fff;
+    }
+
+  }
+
+  input[type="text"]:focus {
+    outline: none;
+    border: none;
+    border-bottom: solid #fff;
+    color: #fff;
+}
+
+  
+  header .navegacao ul .login img {
+    width: 35px;
+    height: 35px;
+  }
+  
+  .banner img {
+    width: 100%;
+    height: auto;
+  }
+  
+  .sobre {
+    text-align: center;
+    padding: 20px;
+    line-height: 30px;
+  }
+  
+  .sobre img {
+    width: 50%;
+    margin: 10px 0;
+  }
+  
+ .servicos {
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+  }
+  
+  .servicos .planos, .servicos .produtos {
+    width: 40%;
+    text-align: center;
+  }
+  
+  .servicos img {
+    width: 500px;
+  }
+  
+  .servicos a {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 15px;
+    background-color: #175A7C;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+  }
+  
+  .servicos a:hover {
+    background-color: #004080;
+  }
+
+  footer {
+    background-color: #1a5c76;
+    color: white;
+    padding: 20px 0;
+}
+
+  .footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    flex-wrap: wrap;
+}
+
+  .footer-coluna {
+    flex: 1;
+    min-width: 250px;
+    text-align: center;
+}
+
+  .footer-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+  .footer-icon {
+    width: 20px;
+    height: 20px;
+}
+
+  .funeraria-logo {
+    max-width: 150px;
+    margin: 0 auto;
+}
+
+  .social-links {
+    display: flex;
+    justify-content: space-evenly;
+    gap: 10px;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+  .social-icon {
+    width: 30px;
+    height: 30px;
+}
+
+  .footer-bottom {
+    text-align: center;
+    margin-top: 20px;
+    border-top: 1px solid #ffffff50;
+    padding-top: 10px;
+}
+
+  .footer-links a {
+    color: white;
+    text-decoration: none;
+    margin: 0 5px;
+}
+
+  .footer-links a:hover {
+    text-decoration: underline;
+}
+
+
+@media screen and (max-width: 770px) {
+
+    .navegacao {
+      display: none;
+    }
+
+  .sobre {
+    line-height: 15px;
+    font-size: 17px;
+
+    img {
+      width: 75%;
+    }
+  }
+
+  .servicos {
+    display: block;
+
+    img {
+      width: 200%;
+      margin-left: 25%;
+    }
+
+    p {
+      width: 200%;
+      margin-left: 25%;
+    }
+
+    h3 {
+      margin-left: 95%;
+    }
+
+    a {
+      width: 60%;
+      margin-left: 80%;
+    }
+
+    div {
+      margin-top: 10%;
+    }
+
+    .produtos h3 {
+      margin-left: 87%;
+    }
+  }
+}

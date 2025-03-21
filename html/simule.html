@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simule seu plano - Funerária La Paz</title>
+    <link rel="stylesheet" href="../css/simule.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <a href="./index.html"><img src="../img/logo.png" alt=""></a>
+          </div>
+    
+          <nav class="navegacao">
+            <ul>
+              <li><a href="./index.html">Página Inicial</a></li>
+              <li><a href="./produtos.html">Produtos</a></li>
+              <li><a href="./planos.html">Planos</a></li>
+              <li><input type="text" placeholder="Pesquisar"></li>
+              <li class="login"><a href="./login.html"><img src="../img/login.png" alt=""></a></li>
+            </ul>
+          </nav>
+    </header>
+    <main>
+      <div class="voltar">
+        <button onclick="history.back()"><img src="../img/botão de voltar.png" alt=""></button>
+      </div>
+      <div class="titulo">
+        <h1>SIMULE SEU PLANO</h1>
+      </div>
+
+      <p class="text">Prezado cliente, agora você pode solicitar a cotação de nosso plano de assistência funerária pelo <br>
+        formulário abaixo.Nossa equipe fará a análise dos dados enviados, confecção de sua proposta e <br>
+        entrará em contato para confirmar as informações e tirar todas às suas dúvidas.</p>
+      <p class="text">Caso tenho qualquer dificuldade entre contato com nossos consultores pelo <br>
+        telefone:<a href="https://www.whatsapp.com">(84) 4002-8922</a></p>
+      <form>
+        <div>
+          <label for="nome">Nome completo:</label>
+          <input id="nome" type="text" required>
+        </div>
+        <div>
+          <label for="cpf">CPF:</label>
+          <input id="cpf" type="text" required>
+        </div>
+        <div>
+          <label for="telefone">Telefone:</label>
+          <input id="telefone" type="tel" required>
+        </div>
+        <div>  
+          <label for="dependentes">Nº de dependentes:</label>
+          <input id="dependentes" type="text" required>
+        </div>
+        <div>
+          <label for="cidade">Cidade:</label>
+          <input id="cidade" type="text" required>
+        </div>  
+        <div>
+          <label for="observacoes">Observações:</label>
+          <input id="observacoes" type="text">
+        </div>
+        <div class="container-button">
+          <button>Confirmar Simulação</button>
+        </div>
+      </form>
+      <img class="qr-code" src="../img/qr-code.png" alt="">
+    </main>
+
+    <footer>
+      <div class="footer-container">
+        <div class="footer-coluna">
+            <div class="footer-item">
+                <img src="../img/localização.png" alt="Ícone de Localização" class="footer-icon">
+                <p>Av. Cruzeiro do Sul, 2630 - Carandiru, São Paulo - SP, 02030-100</p>
+            </div>
+            <div class="footer-item">
+                <img src="../img/relógio.png" alt="Ícone de Relógio" class="footer-icon">
+                <p>Atendimento 24 Horas / Todos os dias.</p>
+            </div>
+        </div>
+
+        <div class="footer-coluna">
+            <img src="../img/logo.png" alt="Logo da Funerária La Paz" class="funeraria-logo">
+        </div>
+
+        <div class="footer-coluna">
+            <p>Acesse nossas redes sociais:</p>
+            <div class="social-links">
+                <a href="https://www.instagram.com" target="_blank">
+                    <img src="../img/logo-instagram.png" alt="Instagram" class="social-icon">
+                </a>
+                <a href="https://www.facebook.com" target="_blank">
+                    <img src="../img/logo-facebook.png" alt="Facebook" class="social-icon">
+                </a>
+                <a href="https://wa.me/" target="_blank">
+                    <img src="../img/logo-whatsapp.png" alt="WhatsApp" class="social-icon">
+                </a>
+            </div>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>© - Todos os direitos reservados</p>
+        <div class="footer-links">
+          <a href="./políticaspriv.html" target="_blank">Política de Privacidade</a> |
+          <a href="./políticavenda.html" target="_blank">Política de Vendas</a> |
+          <a href="./avisoslegais.html" target="_blank">Avisos Legais</a>
+        </div>
+    </div>
+</footer>
+</body>
+</html>

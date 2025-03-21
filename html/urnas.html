@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/vendas.css">
+    <title>Urnas</title>
+</head>
+<body>
+    <header>
+        <div class="logo">
+          <a href="./index.html"><img src="../img/logo.png" alt="">
+        </div>    
+        <nav class="navegacao">
+          <ul>
+            <li><a href="./index.html">Página Inicial</a></li>
+            <li><a href="./produtos.html">Produtos</a></li>
+            <li><a href="./planos.html">Planos</a></li>
+            <li><input type="text" placeholder="Pesquisar"></li>
+            <li class="login"><a href="./login.html"><img src="../img/login.png" alt=""></a></li>
+          </ul>
+        </nav>
+  
+    </header>
+
+
+
+    <main>
+
+        <button onclick="history.back()" class="voltar"><img src="../img/botão de voltar.png" alt="" id="setareturn"></button>
+        <h1 id="titulourna">URNAS</h1>
+
+        <div class="divflexcard">
+            <div class="divimgflex">
+                <img src="../img/urna-branca.jpg" alt="">
+
+            </div>
+
+            <div class="divflexinfo">
+                <h2>URNA BRANCA</h2>
+                <p>Material: Porcelana</p>
+                <p>Tamanhos: Sob medida</p>
+
+                <div class="divflexbutton">
+                    <p>R$220,00</p>
+                    <button id="button1">COMPRAR</button>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="divflexcard">
+            <div class="divimgflex">
+                <img src="../img/urna-preta.jpg" alt="">
+
+            </div>
+
+            <div class="divflexinfo">
+                <h2>URNA PRETA</h2>
+                <p>Material: Metal</p>
+                <p>Tamanhos: Sob medida</p>
+
+                <div class="divflexbutton">
+                    <p>R$299,90</p>
+                    <button id="button2">COMPRAR</button>
+                </div>
+        </div>
+
+
+        </div>
+
+        <div class="divflexcard">
+            <div class="divimgflex">
+                <img src="../img/urna-multicolor.jpg" alt="">
+
+            </div>
+
+            <div class="divflexinfo">
+                <h2>URNA MULTICOLORIDA</h2>
+                <p>Material: Acrílico </p>
+                <p>Tamanhos: Sob medida</p>
+
+                <div class="divflexbutton">
+                    <p>R$245,00</p>
+                    <button id="button3">COMPRAR</button>
+                </div>
+            </div>
+
+
+        </div>
+
+        <div class="divflexcard">
+            <div class="divimgflex">
+                <img src="../img/urna-de-aco.jpg" alt="">
+
+            </div>
+
+            <div class="divflexinfo">
+                <h2>URNA ANTIGA</h2>
+                <p>Material: Aço</p>
+                <p>Tamanhos:7850cm³</p>
+
+                <div class="divflexbutton">
+                    <p>R$150,00</p>
+                    <button id="button4">COMPRAR</button>
+                </div>
+            </div>
+
+
+        </div>
+
+
+        <div class="flexnextpage">
+            <a href=""><button class="big">1</button></a>
+            <a href="./página não encontrada.html"><button class="medium">2</button></a>
+            <a href="./página não encontrada.html"><button class="medium">3</button></a>
+            <a href="./página não encontrada.html"><button id="next">Próxima página</button></a>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+          <div class="footer-coluna">
+              <div class="footer-item">
+                  <img src="../img/localização.png" alt="Ícone de Localização" class="footer-icon">
+                  <p>Av. Cruzeiro do Sul, 2630 - Carandiru, São Paulo - SP, 02030-100</p>
+              </div>
+              <div class="footer-item">
+                  <img src="../img/relógio.png" alt="Ícone de Relógio" class="footer-icon">
+                  <p>Atendimento 24 Horas / Todos os dias.</p>
+              </div>
+          </div>
+
+          <div class="footer-coluna">
+              <img src="../img/logo.png" alt="Logo da Funerária La Paz" class="funeraria-logo">
+          </div>
+
+          <div class="footer-coluna">
+              <p>Acesse nossas redes sociais:</p>
+              <div class="social-links">
+                  <a href="https://www.instagram.com" target="_blank">
+                      <img src="../img/logo-instagram.png" alt="Instagram" class="social-icon">
+                  </a>
+                  <a href="https://www.facebook.com" target="_blank">
+                      <img src="../img/logo-facebook.png" alt="Facebook" class="social-icon">
+                  </a>
+                  <a href="https://wa.me/" target="_blank">
+                      <img src="../img/logo-whatsapp.png" alt="WhatsApp" class="social-icon">
+                  </a>
+              </div>
+          </div>
+      </div>
+      <div class="footer-bottom">
+          <p>© - Todos os direitos reservados</p>
+          <div class="footer-links">
+            <a href="./políticaspriv.html" target="_blank">Política de Privacidade</a> |
+            <a href="./políticavenda.html" target="_blank">Política de Vendas</a> |
+            <a href="./avisoslegais.html" target="_blank">Avisos Legais</a>
+          </div>
+      </div>
+    </footer>
+
+    <dialog id="dialog">
+        <img id="closebutton" src="../img/botao-de-fechar.png" alt="">
+        <img src="../img/exclamacao.png" alt="">
+        <p>Infelizmente, o item que você <br> 
+        procura está indisponível</p>
+    </dialog>
+
+    <script src="../js/vendas.js"></script>
+</body>
+</html>
